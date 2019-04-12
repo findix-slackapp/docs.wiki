@@ -1,3 +1,12 @@
+# IAMユーザーの追加
+IAMコンソールから追加する。手順は、[こちら](https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)。
+* ユーザ名：メールアドレスを設定する。
+* AWSアクセスの種類：**AWSマネジメントコンソールへのアクセス**（パスワードを使用）を選択。
+    * パスワード関係のオプションはデフォルトのまま
+* アクセス権限：**Developers**グループを選択。
+* タグ：なし
+
+
 # AWS CodeStarの管理
 ## メンバーの追加
 ［チーム］＞［チームメンバーを追加する］で追加
