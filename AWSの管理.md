@@ -23,7 +23,15 @@ IAMコンソールから追加する。手順は、[こちら](https://docs.aws.
 参照：https://docs.aws.amazon.com/ja_jp/codestar/latest/userguide/how-to-add-ec2-key.html
 ## EC2に接続
 `$ ssh ec2-user@［パブリックDNS］`
+## CodeDeployに失敗したときの対処方法
+1. EC2に接続して詳細なログ「/var/log/aws/codedeploy-agent/codedeploy-agent.log」を確認する
+2. 原因不明な場合以下を試してみる
 
+> Stop the code deploy agent - sudo service codedeploy-agent stop
+
+> clear all deployments under /opt/codedeploy-agent/deployment-root
+
+> Restart the code deploy agent - sudo service codedeploy-agent start
 
 # コスト管理
 [Cost Explorer](https://docs.aws.amazon.com/ja_jp/awsaccountbilling/latest/aboutv2/cost-explorer-what-is.html)でOK。 
