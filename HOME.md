@@ -25,7 +25,7 @@ SlackAppプロジェクトの全体ルールなどを記述します。プロジ
     1. **管理者**が、そのメンバーをfindix-slackappに招待する。
     1. **管理者**が、そのメンバーをfindix-slackappのallチームに追加する。
 1. AWSの準備
-    1. **管理者**が、AWSのIAMユーザーを追加し招待メールを送る。
+    1. **管理者**が、AWSのIAMユーザーを追加し招待メールを送る。手順は[[こちら|https://github.com/findix-slackapp/docs/wiki/AWS%E3%81%AE%E7%AE%A1%E7%90%86#iam%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AE%E8%BF%BD%E5%8A%A0]]。
     1. **管理者**が、AWSのCodeStarの各プロジェクトに、そのIAMユーザーを追加する。
     1. **メンバー**が、招待メールに従いAWSにログインする。
 1. 開発環境の構築
