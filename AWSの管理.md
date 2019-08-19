@@ -12,7 +12,11 @@ IAMコンソールから追加する。手順は、[こちら](https://docs.aws.
 ［チーム］＞［チームメンバーを追加する］で追加
 * ロールは寄稿者（Contributor）
 * リモートアクセスは許可
-### ユーザープロファイルへのパブリックキーの追加
+## アクセスキーの作成
+[IAM] ＞ [ユーザー] ＞ [ユーザー選択] ＞ [認証情報] ＞ [アクセスキーの作成]
+## 認証情報の設定
+https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/cli-configure-files.html
+## ユーザープロファイルへのパブリックキーの追加
 1. 鍵を生成
 
 `$ ssh-keygen`
