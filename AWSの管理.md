@@ -37,6 +37,30 @@ https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/cli-configure-files.html
 
 > Restart the code deploy agent - sudo service codedeploy-agent start
 
+# ログをCloudWatchに連携
+## EC2にCloudWatch Agentをインストール
+`$ sudo yum install -y awslogs`
+## リージョンを設定
+`$ sudo vi /etc/awslogs/awscli.conf`
+```
+[plugins]
+cwlogs = cwlogs
+[default]
+region = ap-northeast-1
+```
+## 収集するログの設定を追加
+`$ sudo vi /etc/awslogs/awslogs.conf`
+```
+[/var/log/slackbot-stdout.log]
+log_group_name = chiemi/slackbot-stdout-log
+log_stream_name = {instance_id}-slackbot-stdout-log
+file = /var/log/slackbot-stdout.log
+datetime_format = [%a %b %d %H:%M:%S %Y]
+initial_position = start_of_file
+buffer_duration = 5000
+```
+[CloudWatch Logs エージェントのリファレンス](https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AgentReference.html)
+
 # コスト管理
 [Cost Explorer](https://docs.aws.amazon.com/ja_jp/awsaccountbilling/latest/aboutv2/cost-explorer-what-is.html)でOK。 
 
